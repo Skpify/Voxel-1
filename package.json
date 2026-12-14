@@ -25,7 +25,7 @@
     "@mercuryworkshop/bare-mux": "^2.1.9",
     "@mercuryworkshop/epoxy-transport": "file:vendor/mercuryworkshop-epoxy-transport-2.1.28-epx.e5f13bb.tgz",
     "@mercuryworkshop/libcurl-transport": "^1.5.2",
-    "@mercuryworkshop/wisp-js": "^0.4.1",
+    "@mercuryworkshop/wisp-js": "^0.5.4",
     "@titaniumnetwork-dev/ultraviolet": "^3.2.10",
     "@useinterstellar/scramjet": "^1.1.0-fixed",
     "chalk": "^5.4.1",
